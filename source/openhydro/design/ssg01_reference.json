@@ -1,0 +1,139 @@
+{
+  "L": 0.75,
+  "D_max": 0.145,
+  "nose_ratio": 0.34,
+  "tail_ratio": 0.27,
+  "nose_shape": 2.4,
+  "tail_shape": 1.8,
+  "base_radius": 0.018,
+  "shell_density_kg_m3": 1240.0,
+  "wall_thickness_m": 0.003,
+  "shell_mass_kg": null,
+  "roughness_m": 5e-05,
+  "cd_x": 0.3,
+  "cd_n": 0.45,
+  "rho": 1025.0,
+  "motor_tipi": "pervane",
+  "propeller_enabled": true,
+  "propeller_enclosure": "guard",
+  "propeller_guard_radial_clearance_m": 0.01,
+  "propeller_guard_rod_radius_m": 0.0035,
+  "propeller_guard_rod_count": 6,
+  "propeller_guard_axial_length_m": 0.1,
+  "propeller_duct_length_m": 0.045,
+  "propeller_duct_exit_ratio": 1.05,
+  "propeller_diameter_m": 0.075,
+  "propeller_hub_diameter_m": 0.024,
+  "propeller_blades": 3,
+  "propeller_pitch_m": 0.06,
+  "motor_max_rpm": 3600.0,
+  "motor_max_torque_nm": 0.25,
+  "itki_max_n": 6.0,
+  "motor_guc_w": 75.0,
+  "motor_verim": 0.55,
+  "batarya_wh": 120.0,
+  "components": [
+    {
+      "name": "Batarya paketi",
+      "mass_kg": 2.4,
+      "x_m": 0.43,
+      "y_m": 0.0,
+      "z_m": 0.005,
+      "material": "lipo"
+    },
+    {
+      "name": "Kamera ve kontrol kartı",
+      "mass_kg": 0.65,
+      "x_m": 0.18,
+      "y_m": 0.0,
+      "z_m": -0.01,
+      "material": "electronics"
+    },
+    {
+      "name": "Motor",
+      "mass_kg": 0.55,
+      "x_m": 0.64,
+      "y_m": 0.0,
+      "z_m": 0.0,
+      "material": "generic"
+    },
+    {
+      "name": "Alt balast",
+      "mass_kg": 2.0,
+      "x_m": 0.33,
+      "y_m": 0.0,
+      "z_m": 0.045,
+      "material": "lead"
+    },
+    {
+      "name": "Sızdırmaz elektronik muhafaza",
+      "mass_kg": 1.0,
+      "x_m": 0.38,
+      "y_m": 0.0,
+      "z_m": 0.0,
+      "material": "aluminum-6082"
+    },
+    {
+      "name": "Denge balastı",
+      "mass_kg": 2.641605899262255,
+      "x_m": 0.3431751954557791,
+      "y_m": 0.0,
+      "z_m": 0.045,
+      "material": "lead"
+    }
+  ],
+  "fins": [
+    {
+      "chord_m": 0.115,
+      "span_m": 0.075,
+      "x_m": -0.255,
+      "phi_deg": 0.0,
+      "h_m": 0.035,
+      "cd": 1.1,
+      "cd_axial": 0.02,
+      "thickness_m": 0.002,
+      "material": "aluminum-6082",
+      "taper": 0.65,
+      "sweep_deg": 12.0
+    },
+    {
+      "chord_m": 0.115,
+      "span_m": 0.075,
+      "x_m": -0.255,
+      "phi_deg": 90.0,
+      "h_m": 0.035,
+      "cd": 1.1,
+      "cd_axial": 0.02,
+      "thickness_m": 0.002,
+      "material": "aluminum-6082",
+      "taper": 0.65,
+      "sweep_deg": 12.0
+    },
+    {
+      "chord_m": 0.115,
+      "span_m": 0.075,
+      "x_m": -0.255,
+      "phi_deg": 180.0,
+      "h_m": 0.035,
+      "cd": 1.1,
+      "cd_axial": 0.02,
+      "thickness_m": 0.002,
+      "material": "aluminum-6082",
+      "taper": 0.65,
+      "sweep_deg": 12.0
+    },
+    {
+      "chord_m": 0.115,
+      "span_m": 0.075,
+      "x_m": -0.255,
+      "phi_deg": 270.0,
+      "h_m": 0.035,
+      "cd": 1.1,
+      "cd_axial": 0.02,
+      "thickness_m": 0.002,
+      "material": "aluminum-6082",
+      "taper": 0.65,
+      "sweep_deg": 12.0
+    }
+  ]
+}

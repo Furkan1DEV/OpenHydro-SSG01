@@ -1,0 +1,29 @@
+/* Hallmark · SSG-01 workbench tokens · technical editorial / sea-glass */
+:root {
+  --color-ink: oklch(15% 0.02 250);
+  --color-ink-2: oklch(18% 0.022 250);
+  --color-paper: oklch(22% 0.024 250);
+  --color-paper-2: oklch(25% 0.026 250);
+  --color-rule: oklch(36% 0.025 250);
+  --color-copy: oklch(91% 0.018 220);
+  --color-copy-muted: oklch(70% 0.028 225);
+  --color-accent: oklch(76% 0.09 190);
+  --color-accent-deep: oklch(56% 0.10 190);
+  --color-warning: oklch(78% 0.10 80);
+  --color-danger: oklch(70% 0.13 25);
+  --font-display: "IBM Plex Serif", "Source Serif 4", Georgia, serif;
+  --font-body: "IBM Plex Sans", "Aptos", "Helvetica Neue", sans-serif;
+  --font-code: "IBM Plex Mono", "Cascadia Code", monospace;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --radius-tight: 3px;
+  --radius-control: 5px;
+  --rule-hairline: 1px solid color-mix(in oklch, var(--color-rule) 72%, transparent);
+  --ease-out: cubic-bezier(.2,.8,.2,1);
+  --dur-fast: 120ms;
+  --dur-normal: 180ms;
+}

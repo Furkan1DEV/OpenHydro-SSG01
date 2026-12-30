@@ -1,0 +1,19 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+numpy-stl>=3.0
+trimesh>=5.2
+manifold3d>=3.5
+scikit-learn>=1.4
+SALib>=1.5
+fastapi>=0.110
+uvicorn[standard]>=0.29
+httpx>=0.27
+pytest>=8.0
+# Faz 3 (CFD): PyFluent ile lisansli cozucuye baglanti (v252 dogrulandi).
+# NOT: pandas>=3 gerektirmez (cfd_data temel API kullanir); pyfluent kurulumu
+# pandas'i 2.x'e indirebilir, zararsizdir (2026-10-09 dogrulandi).
+ansys-fluent-core>=0.27
+# CFD sonuclarini yerel Python ile meshio/VTK uzerinden incelemek icin
+pyvista>=0.49
